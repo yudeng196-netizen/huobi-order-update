@@ -1,9 +1,9 @@
 ﻿{
-    "build":  160,
+    "build":  161,
     "version":  "1.0.5",
-    "builtAt":  "2027-01-01T22:35:00+08:00",
-    "notes":  "Build 160：新增淘宝联盟（阿里妈妈）双模式接入（支持官方开放平台 API + 阿里妈妈网页后台扫码直连，内置一键查券转链、净成本比价、同号自买拦截、买手日上限与返利台账）；新增副电脑「仅退款」自动申请独立关闭开关",
-    "packagePath":  "packages/huobi-build160-20270101.zip",
-    "sha256":  "34a0b5ef24f3528ce3a9447a591ed1e81fb175e71763855247ac3df3b890a064",
-    "size":  2357583
+    "builtAt":  "2027-01-01T22:40:00+08:00",
+    "notes":  "Build 161：修复阿里妈妈扫码登录窗手动关闭后未提取会话的问题，新增「提取已登录会话」一键按钮并兼容新版 pub.alimama.com 登录校验",
+    "packagePath":  "packages/huobi-build161-20270101.zip",
+    "sha256":  "d28f0cf5ac526c781c2ecd3624210bd33688df4a29e2117af8891f87ba2b45df",
+    "size":  2358761
 }
