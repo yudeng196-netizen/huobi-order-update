@@ -1,9 +1,9 @@
 ﻿{
-    "build":  153,
+    "build":  154,
     "version":  "1.0.5",
-    "builtAt":  "2027-01-01T20:25:00+08:00",
-    "notes":  "Build 153：内置 GitHub 一键增量热更新源（零配置、免梯子直连 api.github.com + 国内镜像兜底）",
-    "packagePath":  "packages/huobi-build153-20270101.zip",
-    "sha256":  "8edb764cb4df814bb880f05f93b5c53a1639cc058f50f3c2b1552665c245d473",
-    "size":  2309443
+    "builtAt":  "2027-01-01T20:30:00+08:00",
+    "notes":  "Build 154：新增多电脑双向云同步（本地备注 + 采购单号 + 采购链接/商品货源记忆，私有库加密配置码一键导入，绝不上传Cookie）",
+    "packagePath":  "packages/huobi-build154-20270101.zip",
+    "sha256":  "fc7fd49f5b120d2a3dc1bdb439edcda4444385af22768e3c39cfa8af5c55d68d",
+    "size":  2324657
 }
