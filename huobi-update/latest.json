@@ -1,9 +1,9 @@
 ﻿{
-    "build":  156,
+    "build":  157,
     "version":  "1.0.5",
-    "builtAt":  "2027-01-01T21:00:00+08:00",
-    "notes":  "Build 156：修复已掉线旧账号误覆盖已登录账号、同步后自动刷新本机浏览器分区 Cookie、清理空货源占位使云同步提速 10 倍，并新增主力电脑推账号/副电脑拉账号一键按钮",
-    "packagePath":  "packages/huobi-build156-20270101.zip",
-    "sha256":  "179422b0cac115ce09b5a1afe4fc01089ee6566d9303c0ed40a4eee6bde4fa84",
-    "size":  2330448
+    "builtAt":  "2027-01-01T21:15:00+08:00",
+    "notes":  "Build 157：彻底修复增量更新写入路径多一层 dist/dist 的 Bug，修复一键更新重启前先释放单实例锁并关闭旧进程，同步提速 10 倍并支持主力电脑/副电脑一键同步采购账号",
+    "packagePath":  "packages/huobi-build157-20270101.zip",
+    "sha256":  "06215fa4ba9209d7df7171f099a06f9d5457a73943aa787f6cbdc024b8941aef",
+    "size":  2330763
 }
