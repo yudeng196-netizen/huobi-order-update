@@ -1,9 +1,9 @@
 ﻿{
-    "build":  158,
+    "build":  159,
     "version":  "1.0.5",
-    "builtAt":  "2027-01-01T21:30:00+08:00",
-    "notes":  "Build 158：云同步移除冗余 productPurchases 缓存，快照体积直降 85%（2.37MB→约 300KB），彻底解决 stream has been aborted 超时，秒级双向同步采购账号",
-    "packagePath":  "packages/huobi-build158-20270101.zip",
-    "sha256":  "5844e7e6c9ea23acc1b09dfc7126b0ad0c066f0440d3c0ab856f07230426fe72",
-    "size":  2331167
+    "builtAt":  "2027-01-01T21:40:00+08:00",
+    "notes":  "Build 159：采购账号与店铺配置独立走约 10KB 的 AES-256 加密保险箱文件（sync/huobi-vault.json.gz），1 秒极速推拉账号不再受大订单快照影响或报 stream has been aborted",
+    "packagePath":  "packages/huobi-build159-20270101.zip",
+    "sha256":  "4ff7397d3ffb612524e28141e419df6c4dbe243808f3ea78f438207319dd8e79",
+    "size":  2332477
 }
