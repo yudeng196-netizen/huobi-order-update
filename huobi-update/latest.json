@@ -1,9 +1,9 @@
 ﻿{
-    "build":  159,
+    "build":  160,
     "version":  "1.0.5",
-    "builtAt":  "2027-01-01T21:40:00+08:00",
-    "notes":  "Build 159：采购账号与店铺配置独立走约 10KB 的 AES-256 加密保险箱文件（sync/huobi-vault.json.gz），1 秒极速推拉账号不再受大订单快照影响或报 stream has been aborted",
-    "packagePath":  "packages/huobi-build159-20270101.zip",
-    "sha256":  "4ff7397d3ffb612524e28141e419df6c4dbe243808f3ea78f438207319dd8e79",
-    "size":  2332477
+    "builtAt":  "2027-01-01T22:35:00+08:00",
+    "notes":  "Build 160：新增淘宝联盟（阿里妈妈）双模式接入（支持官方开放平台 API + 阿里妈妈网页后台扫码直连，内置一键查券转链、净成本比价、同号自买拦截、买手日上限与返利台账）；新增副电脑「仅退款」自动申请独立关闭开关",
+    "packagePath":  "packages/huobi-build160-20270101.zip",
+    "sha256":  "34a0b5ef24f3528ce3a9447a591ed1e81fb175e71763855247ac3df3b890a064",
+    "size":  2357583
 }
