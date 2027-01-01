@@ -1,9 +1,9 @@
 ﻿{
-    "build":  154,
+    "build":  155,
     "version":  "1.0.5",
-    "builtAt":  "2027-01-01T20:30:00+08:00",
-    "notes":  "Build 154：新增多电脑双向云同步（本地备注 + 采购单号 + 采购链接/商品货源记忆，私有库加密配置码一键导入，绝不上传Cookie）",
-    "packagePath":  "packages/huobi-build154-20270101.zip",
-    "sha256":  "fc7fd49f5b120d2a3dc1bdb439edcda4444385af22768e3c39cfa8af5c55d68d",
-    "size":  2324657
+    "builtAt":  "2027-01-01T20:50:00+08:00",
+    "notes":  "Build 155：多电脑云同步新增 AES-256-GCM 加密同步采购账号会话（另一台电脑可直接点进采购订单）与微信小店基础配置（不同步小店网页Cookie防互踢）",
+    "packagePath":  "packages/huobi-build155-20270101.zip",
+    "sha256":  "e3d78df2f12a244364257dbe65a92879caa9ae6087b77081afc456ebcfcc1185",
+    "size":  2329144
 }
