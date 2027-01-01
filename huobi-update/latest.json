@@ -1,0 +1,9 @@
+﻿{
+    "build":  153,
+    "version":  "1.0.5",
+    "builtAt":  "2027-01-01T20:25:00+08:00",
+    "notes":  "Build 153：内置 GitHub 一键增量热更新源（零配置、免梯子直连 api.github.com + 国内镜像兜底）",
+    "packagePath":  "packages/huobi-build153-20270101.zip",
+    "sha256":  "8edb764cb4df814bb880f05f93b5c53a1639cc058f50f3c2b1552665c245d473",
+    "size":  2309443
+}
