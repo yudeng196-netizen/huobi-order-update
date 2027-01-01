@@ -1,9 +1,9 @@
 ﻿{
-    "build":  155,
+    "build":  156,
     "version":  "1.0.5",
-    "builtAt":  "2027-01-01T20:50:00+08:00",
-    "notes":  "Build 155：多电脑云同步新增 AES-256-GCM 加密同步采购账号会话（另一台电脑可直接点进采购订单）与微信小店基础配置（不同步小店网页Cookie防互踢）",
-    "packagePath":  "packages/huobi-build155-20270101.zip",
-    "sha256":  "e3d78df2f12a244364257dbe65a92879caa9ae6087b77081afc456ebcfcc1185",
-    "size":  2329144
+    "builtAt":  "2027-01-01T21:00:00+08:00",
+    "notes":  "Build 156：修复已掉线旧账号误覆盖已登录账号、同步后自动刷新本机浏览器分区 Cookie、清理空货源占位使云同步提速 10 倍，并新增主力电脑推账号/副电脑拉账号一键按钮",
+    "packagePath":  "packages/huobi-build156-20270101.zip",
+    "sha256":  "179422b0cac115ce09b5a1afe4fc01089ee6566d9303c0ed40a4eee6bde4fa84",
+    "size":  2330448
 }
