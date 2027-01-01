@@ -1,9 +1,9 @@
 ﻿{
-    "build":  157,
+    "build":  158,
     "version":  "1.0.5",
-    "builtAt":  "2027-01-01T21:15:00+08:00",
-    "notes":  "Build 157：彻底修复增量更新写入路径多一层 dist/dist 的 Bug，修复一键更新重启前先释放单实例锁并关闭旧进程，同步提速 10 倍并支持主力电脑/副电脑一键同步采购账号",
-    "packagePath":  "packages/huobi-build157-20270101.zip",
-    "sha256":  "06215fa4ba9209d7df7171f099a06f9d5457a73943aa787f6cbdc024b8941aef",
-    "size":  2330763
+    "builtAt":  "2027-01-01T21:30:00+08:00",
+    "notes":  "Build 158：云同步移除冗余 productPurchases 缓存，快照体积直降 85%（2.37MB→约 300KB），彻底解决 stream has been aborted 超时，秒级双向同步采购账号",
+    "packagePath":  "packages/huobi-build158-20270101.zip",
+    "sha256":  "5844e7e6c9ea23acc1b09dfc7126b0ad0c066f0440d3c0ab856f07230426fe72",
+    "size":  2331167
 }
