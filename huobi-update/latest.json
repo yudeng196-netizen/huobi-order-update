@@ -1,9 +1,9 @@
 ﻿{
-    "build":  168,
+    "build":  169,
     "version":  "1.0.5",
-    "builtAt":  "2027-01-02T19:40:00+08:00",
-    "notes":  "Build 168: 修复已掉线采购账号定时检测刷新 updated_at 导致删除墓碑被反向覆盖复活的 Bug，掉线旧号永久无法覆盖删除记录",
-    "packagePath":  "packages/huobi-build168-20270102.zip",
-    "sha256":  "b9d3ffedbe38c20ab30798f953e190397f9758bec72ca2a76c3b4471dfba8975",
-    "size":  2375813
+    "builtAt":  "2027-01-02T20:45:00+08:00",
+    "notes":  "Build 169: 修复云同步 syncPartitionCookies 每次清空原生分区 Cookie 及两台电脑因 _m_h5_tk/isg 轮换互相覆盖导致淘宝频繁掉线的 Bug（保留多电脑 Cookie 同步能力，但绝不覆写/清空已在线电脑的原生分区）",
+    "packagePath":  "packages/huobi-build169-20270102.zip",
+    "sha256":  "2b443f43a5a51ffcbff2c24daf8c85734de2ee97f730fbafcc177de597492867",
+    "size":  2377318
 }
