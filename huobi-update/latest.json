@@ -1,9 +1,9 @@
 ﻿{
-    "build":  164,
+    "build":  165,
     "version":  "1.0.5",
-    "builtAt":  "2027-01-02T10:49:00+08:00",
-    "notes":  "Build 164: 折淘客高佣转链完善本地订单库products_json商品标题自动反查，支持直接输入历史采购淘宝链接转链",
-    "packagePath":  "packages/huobi-build164-20270102.zip",
-    "sha256":  "580d9327b5bd288a811cbca2f8c556aafc5b948fbe61a61fcc288b36787416f7",
-    "size":  2363110
+    "builtAt":  "2027-01-02T15:20:00+08:00",
+    "notes":  "Build 165: 拼多多问号价/前往APP查看价格自动读取本页rawData SKU并直达确认订单页（支持待核对规格确认页补全、推荐规格高亮排序、件数微调、自动带入已创建收货地址、绝不泄露groupID按拼团价报价）",
+    "packagePath":  "packages/huobi-build165-20270102.zip",
+    "sha256":  "a565e249afd44e00ca9dcbb0aea2ae261d594fe7754fe07391f6a3888e123ae7",
+    "size":  2373919
 }
