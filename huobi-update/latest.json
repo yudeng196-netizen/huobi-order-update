@@ -1,9 +1,9 @@
 ﻿{
-    "build":  165,
+    "build":  166,
     "version":  "1.0.5",
-    "builtAt":  "2027-01-02T15:20:00+08:00",
-    "notes":  "Build 165: 拼多多问号价/前往APP查看价格自动读取本页rawData SKU并直达确认订单页（支持待核对规格确认页补全、推荐规格高亮排序、件数微调、自动带入已创建收货地址、绝不泄露groupID按拼团价报价）",
-    "packagePath":  "packages/huobi-build165-20270102.zip",
-    "sha256":  "a565e249afd44e00ca9dcbb0aea2ae261d594fe7754fe07391f6a3888e123ae7",
-    "size":  2373919
+    "builtAt":  "2027-01-02T18:50:00+08:00",
+    "notes":  "Build 166: 云同步新增采购账号删除墓碑机制，在一台电脑删除或改名采购账号后立即同步清理云端与另一台电脑，彻底杜绝已删账号反复复活",
+    "packagePath":  "packages/huobi-build166-20270102.zip",
+    "sha256":  "da32aab2d96e924999d594aaf513fc6896007e9ad0a57e4875926a98e9bcd0e1",
+    "size":  2375375
 }
