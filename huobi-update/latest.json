@@ -1,9 +1,9 @@
 ﻿{
-    "build":  163,
+    "build":  164,
     "version":  "1.0.5",
-    "builtAt":  "2027-01-02T10:45:00+08:00",
-    "notes":  "Build 163: 折淘客高佣转链自动适配淘宝新版加密open_iid(支持商品标题/分享文案/本地订单数字ID自动检索并相似度校验防错链)",
-    "packagePath":  "packages/huobi-build163-20270102.zip",
-    "sha256":  "f2577ef7d731d2f3abc588ed5c6438776094da07071cd03b2308d4069efabddd",
-    "size":  2362955
+    "builtAt":  "2027-01-02T10:49:00+08:00",
+    "notes":  "Build 164: 折淘客高佣转链完善本地订单库products_json商品标题自动反查，支持直接输入历史采购淘宝链接转链",
+    "packagePath":  "packages/huobi-build164-20270102.zip",
+    "sha256":  "580d9327b5bd288a811cbca2f8c556aafc5b948fbe61a61fcc288b36787416f7",
+    "size":  2363110
 }
