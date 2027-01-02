@@ -1,9 +1,9 @@
 ﻿{
-    "build":  161,
+    "build":  162,
     "version":  "1.0.5",
-    "builtAt":  "2027-01-01T22:40:00+08:00",
-    "notes":  "Build 161：修复阿里妈妈扫码登录窗手动关闭后未提取会话的问题，新增「提取已登录会话」一键按钮并兼容新版 pub.alimama.com 登录校验",
-    "packagePath":  "packages/huobi-build161-20270101.zip",
-    "sha256":  "d28f0cf5ac526c781c2ecd3624210bd33688df4a29e2117af8891f87ba2b45df",
-    "size":  2358761
+    "builtAt":  "2027-01-02T10:40:00+08:00",
+    "notes":  "Build 162：淘宝联盟接入折淘客官方授权高佣转链 API（open_gaoyongzhuanlian + open_dingdanchaxun2 自动对账），零滑块、0.2 秒查券转链，佣金 100% 直进自己的阿里妈妈账户",
+    "packagePath":  "packages/huobi-build162-20270102.zip",
+    "sha256":  "d134f2ebaa8bb7ee9b2acfb59f2b5d53f85c9f099d73728d8a264e7396982bd1",
+    "size":  2361178
 }
