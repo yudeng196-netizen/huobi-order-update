@@ -1,9 +1,9 @@
 ﻿{
-    "build":  162,
+    "build":  163,
     "version":  "1.0.5",
-    "builtAt":  "2027-01-02T10:40:00+08:00",
-    "notes":  "Build 162：淘宝联盟接入折淘客官方授权高佣转链 API（open_gaoyongzhuanlian + open_dingdanchaxun2 自动对账），零滑块、0.2 秒查券转链，佣金 100% 直进自己的阿里妈妈账户",
-    "packagePath":  "packages/huobi-build162-20270102.zip",
-    "sha256":  "d134f2ebaa8bb7ee9b2acfb59f2b5d53f85c9f099d73728d8a264e7396982bd1",
-    "size":  2361178
+    "builtAt":  "2027-01-02T10:45:00+08:00",
+    "notes":  "Build 163: 折淘客高佣转链自动适配淘宝新版加密open_iid(支持商品标题/分享文案/本地订单数字ID自动检索并相似度校验防错链)",
+    "packagePath":  "packages/huobi-build163-20270102.zip",
+    "sha256":  "f2577ef7d731d2f3abc588ed5c6438776094da07071cd03b2308d4069efabddd",
+    "size":  2362955
 }
