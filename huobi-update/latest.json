@@ -1,9 +1,9 @@
 ﻿{
-    "build":  167,
+    "build":  168,
     "version":  "1.0.5",
-    "builtAt":  "2027-01-02T18:55:00+08:00",
-    "notes":  "Build 167: 云同步新增采购账号删除墓碑机制，删除或改名采购账号后立即同步清理云端与另一台电脑，彻底杜绝已删账号反复复活",
-    "packagePath":  "packages/huobi-build167-20270102.zip",
-    "sha256":  "886311bac484eb3b225378269fe64882f35ebc9347b2c890d139ee06577b611e",
-    "size":  2375377
+    "builtAt":  "2027-01-02T19:40:00+08:00",
+    "notes":  "Build 168: 修复已掉线采购账号定时检测刷新 updated_at 导致删除墓碑被反向覆盖复活的 Bug，掉线旧号永久无法覆盖删除记录",
+    "packagePath":  "packages/huobi-build168-20270102.zip",
+    "sha256":  "b9d3ffedbe38c20ab30798f953e190397f9758bec72ca2a76c3b4471dfba8975",
+    "size":  2375813
 }
